@@ -19,7 +19,7 @@ Created by **[Ayoola Damisile](https://github.com/Ayoola-tech2024)**
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
 [![Security: AES--256--GCM](https://img.shields.io/badge/security-AES--256--GCM-success.svg)]()
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Ayoola-tech2024/envvault/pulls)
 
 [Quick Start](#-quick-start) • [Why EnvVault](#-why-envvault) • [Comparison](#-feature-comparison-matrix) • [CLI Commands](#-cli-command-reference) • [Security Audit](#-security-audit--linters) • [CI/CD Workflow](#-cicd-integration) • [License](#-license)
 
@@ -173,7 +173,7 @@ steps:
     with:
       node-version: '20'
   
-  - run: npm install -g envvault-cli
+  - run: npm install -g @damisile_ayoola/envvault
   - run: envvault run -- npm run build
     env:
       ENVVAULT_PASSWORD: ${{ secrets.ENVVAULT_MASTER_PASSWORD }}
