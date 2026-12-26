@@ -1,11 +1,17 @@
 {
   "name": "@damisile_ayoola/envvault",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Secure, encrypted environment variable manager with process injection, security auditing, and zero-dependency crypto",
   "main": "src/vault.js",
   "bin": {
     "envvault": "bin/envvault.js"
   },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "type": "module",
   "scripts": {
     "test": "node --test tests/vault.test.js",
